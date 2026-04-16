@@ -1,0 +1,12 @@
+# Core — always required
+python-dotenv>=1.0.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0   # covers OpenAI + any OpenAI-compatible endpoint
+                           # (Qwen/DashScope, Ollama, Groq, Together AI, LM Studio, OpenRouter …)
+pandas>=2.0.0
+rapidfuzz>=3.0.0
+openpyxl>=3.1.0
+
+# Provider-specific — install only the one you need
+# langchain-anthropic>=0.2.0        # LLM_PROVIDER = "anthropic"
+# langchain-google-genai>=2.0.0     # LLM_PROVIDER = "google"

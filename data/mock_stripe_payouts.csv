@@ -1,0 +1,14 @@
+id,created,type,amount,currency,fee,net,description,customer_name,customer_email,source_id
+ch_001,2024-03-02,charge,1500.00,SGD,43.50,1456.50,ACM-2024-001,Acme Corp,accounts@acmecorp.com,src_001
+ch_002,2024-03-04,charge,820.50,SGD,23.79,796.71,BRT-2024-002,Bright Solutions,billing@brightsolutions.sg,src_002
+ch_003,2024-03-06,charge,3200.00,SGD,92.80,3107.20,Chen Partners INV CNP-2024-003,Chen and Partners,finance@chenpartners.com.sg,src_003
+ch_004,2024-03-08,charge,475.00,SGD,13.78,461.22,DLT-2024-004,Delta Tech,pay@deltatech.sg,src_004
+ch_005,2024-03-11,charge,990.75,SGD,28.73,962.02,ECH-2024-005,Echo Systems Pte Ltd,ar@echosystems.sg,src_005
+ch_006,2024-03-13,charge,2100.00,SGD,60.90,2039.10,Payment for FRT-2024-006,Frontier Logistics,accounts@frontierlogistics.sg,src_006
+ch_007,2024-03-15,charge,650.00,SGD,18.85,631.15,GLB-2024-007,Global Imports Singapore,pay@globalimports.sg,src_007
+ch_008,2024-03-16,charge,4500.00,SGD,130.50,4369.50,HVT-2024-008,Harbour View Trading,finance@hvtrading.sg,src_008
+ch_009,2024-03-19,charge,310.25,SGD,8.99,301.26,INV-2024-009,Innova Retail Pte Ltd,billing@innovaretail.sg,src_009
+ch_010,2024-03-21,charge,1900.00,SGD,55.10,1844.90,JGF-2024-010,Jade Garden,info@jadegarden.sg,src_010
+ch_011,2024-03-23,charge,725.00,SGD,21.03,703.97,Kestrel Advisory KST-2024-011,Kestrel Advisory Pte,admin@kestreladvisory.sg,src_011
+ch_012,2024-03-28,charge,560.00,SGD,16.24,543.76,LMN2024012,Luminary Events,events@luminaryevents.sg,src_012
+ch_013,2024-03-29,charge,250.00,SGD,7.25,242.75,UNKNOWN-REF-999,Random Payment Co,unknown@random.com,src_013
